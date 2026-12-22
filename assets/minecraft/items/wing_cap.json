@@ -1,6 +1,94 @@
-﻿{
-  "model": {
-    "type": "minecraft:model",
-    "model": "hats:item/wing_cap"
-  }
+{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:display_context",
+                  "cases":  [
+                                {
+                                    "when":  "gui",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "minecraft:custom_model_data",
+                                                  "index":  0,
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "helmet:empty",
+                                                                    "model":  {
+                                                                                  "type": "minecraft:model", "model": "hats:item/empty_helmet_slot"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:leather_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/leather_helmet",
+                                                                                  "tints":  [
+                                                                                                {
+                                                                                                    "type":  "minecraft:dye",
+                                                                                                    "default":  -6265536
+                                                                                                }
+                                                                                            ]
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:copper_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/copper_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:chainmail_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/chainmail_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:iron_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/iron_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:golden_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/golden_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:diamond_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/diamond_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:netherite_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/netherite_helmet"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "helmet:turtle_helmet",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "minecraft:item/turtle_helmet"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "hats:item/wing_cap"
+                                                               }
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "hats:item/wing_cap"
+                               }
+              }
 }
